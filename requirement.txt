@@ -1,0 +1,12 @@
+# backend
+
+fastapi
+uvicorn
+pydantic
+pillow
+python-multipart
+openai
+requests
+
+# frontend
+streamlit
